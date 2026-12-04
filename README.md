@@ -2,4 +2,4 @@
 it recognise your face in real time 
 
 
-https://app.emergent.sh/chat
+https://mood-mirror-31--6maep5j5.preview.emergentagent.com/
